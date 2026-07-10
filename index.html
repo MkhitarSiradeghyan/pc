@@ -1,12 +1,370 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nexus</title>
     <link rel="stylesheet" href="main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero_wrap">
+                    <div class="hero_main">
+                        <div class="hero_subheading c_subheading">Premium Gaming</div>
+                        <h1 class="hero_heading">
+                            <span>Next</span>
+                            <span>Generation</span>
+                            <span>Power</span>
+                        </h1>
+                        <p class="hero_text">Минималистичный дизайн. Максимальная производительность. Созданы для тех,
+                            кто не идет на компромиссы.</p>
+                        <div class="hero_order">
+                            <button class="hero_button c_button">Выбрать конфигурацию</button>
+                            <div class="hero_price">От 199 990 ₽</div>
+                        </div>
+                    </div>
+                    <div class="hero_illustration">
+                        <div class="hero_img">
+                            <img src="./img/hero.jpg" alt="Hero Image">
+                            <div class="hero_pompulik hero_pompulik_1">
+                                <div class="hero_pompulik_main">i9-14900KS</div>
+                                <div class="hero_pompulik_sec">CPU</div>
+                            </div>
+                            <div class="hero_pompulik hero_pompulik_2">
+                                <div class="hero_pompulik_main">RTX 4090</div>
+                                <div class="hero_pompulik_sec">GPU</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero_scroll">
+                        <div class="hero_scroll_dot"></div>
+                    </div>
+                    <img src="./img/hexagon.svg" alt="Hexagon" class="hero_hex hero_hex_1">
+                    <img src="./img/hexagon.svg" alt="Hexagon" class="hero_hex hero_hex_2">
+                </div>
+            </div>
+        </section>
+        <section class="spec">
+            <div class="container">
+                <div class="spec_wrap">
+                    <div class="spec_heading">
+                        <div class="c_subheading">Возможности</div>
+                        <h2 class="spec_title c_title">Технические <span class="orange">характеристики</span></h2>
+                    </div>
+                    <div class="spec_list">
+                        <div class="spec_item">
+                            <div class="spec_number">01</div>
+                            <div class="spec_icon"><i data-lucide="zap"></i></div>
+                            <div class="spec_name">Производительность</div>
+                            <div class="spec_text">300+ FPS</div>
+                        </div>
+                        <div class="spec_item">
+                            <div class="spec_number">02</div>
+                            <div class="spec_icon"><i data-lucide="snowflake"></i></div>
+                            <div class="spec_name">Охлаждение</div>
+                            <div class="spec_text">Жидкостная система</div>
+                        </div>
+                        <div class="spec_item">
+                            <div class="spec_number">03</div>
+                            <div class="spec_icon"><i data-lucide="sparkles"></i></div>
+                            <div class="spec_name">Подсветка</div>
+                            <div class="spec_text">Кастомизация</div>
+                        </div>
+                        <div class="spec_item">
+                            <div class="spec_number">04</div>
+                            <div class="spec_icon"><i data-lucide="cpu"></i></div>
+                            <div class="spec_name">Комплектующие</div>
+                            <div class="spec_text">Премиум бренды</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="config">
+            <div class="container">
+                <div class="config_wrap">
+                    <div class="config_heading">
+                        <div class="c_subheading">Конфигурации</div>
+                        <h2 class="config_title c_title">Выберите свой <span class="orange">идеальный вариант</span>
+                        </h2>
+                    </div>
+                    <div class="config_list">
+                        <div class="config_card">
+                            <div class="config_img">
+                                <div class="config_img_title">Tier 01</div>
+                                <img src="https://img.evetech.co.za/repository/ez/creating-a-stealth-black-pc-build-on-a-tight-budge-banner.webp"
+                                    alt="">
+                            </div>
+                            <div class="config_head">
+                                <div class="config_name">Entry</div>
+                                <div class="config_price">199 990 <span class="config_currency">₽</span></div>
+                            </div>
+                            <hr class="config_hr">
+                            <ul class="config_params">
+                                <li class="config_param">RTX 4070 Super</li>
+                                <li class="config_param">i7-14700K</li>
+                                <li class="config_param">32GB DDR5</li>
+                                <li class="config_param">1TB NVMe</li>
+                            </ul>
+                            <button class="config_button c_button">Выбрать</button>
+                        </div>
+                        <div class="config_card">
+                            <div class="config_img">
+                                <div class="config_img_title">Tier 02</div>
+                                <img src="https://img.evetech.co.za/repository/ez/creating-a-stealth-black-pc-build-on-a-tight-budge-banner.webp"
+                                    alt="">
+                            </div>
+                            <div class="config_head">
+                                <div class="config_name">Pro</div>
+                                <div class="config_price">319 990 <span class="config_currency">₽</span></div>
+                            </div>
+                            <hr class="config_hr">
+                            <ul class="config_params">
+                                <li class="config_param">RTX 4080 Super</li>
+                                <li class="config_param">i9-14900K</li>
+                                <li class="config_param">64GB DDR5</li>
+                                <li class="config_param">2TB NVMe</li>
+                            </ul>
+                            <button class="config_button c_button">Выбрать</button>
+                        </div>
+                        <div class="config_card">
+                            <div class="config_img">
+                                <div class="config_img_title">Tier 03</div>
+                                <img src="https://img.evetech.co.za/repository/ez/creating-a-stealth-black-pc-build-on-a-tight-budge-banner.webp"
+                                    alt="">
+                            </div>
+                            <div class="config_head">
+                                <div class="config_name">Ultimate</div>
+                                <div class="config_price">499 990 <span class="config_currency">₽</span></div>
+                            </div>
+                            <hr class="config_hr">
+                            <ul class="config_params">
+                                <li class="config_param">RTX 4090</li>
+                                <li class="config_param">i9-14900KS</li>
+                                <li class="config_param">128GB DDR5</li>
+                                <li class="config_param">4TB NVMe</li>
+                            </ul>
+                            <button class="config_button c_button">Выбрать</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="perf">
+            <div class="container">
+                <div class="perf_wrap">
+                    <div class="perf_content">
+                        <div class="perf_heading">
+                            <div class="c_subheading">Производительность</div>
+                            <h2 class="perf_title c_title">Цифры,<br><span class="orange">которые впечатляют</span></h2>
+                        </div>
+                        <ul class="perf_list">
+                            <li class="perf_item">
+                                <div class="perf_number">300+</div>
+                                <div class="perf_name">кадров</div>
+                                <p class="perf_text">FPS в Cyberpunk 2077</p>
+                            </li>
+                            <li class="perf_item">
+                                <div class="perf_number">500+</div>
+                                <div class="perf_name">кадров</div>
+                                <p class="perf_text">FPS в CS2</p>
+                            </li>
+                            <li class="perf_item">
+                                <div class="perf_number">4K</div>
+                                <div class="perf_name">120Hz</div>
+                                <p class="perf_text">Максимальное качество</p>
+                            </li>
+                            <li class="perf_item">
+                                <div class="perf_number">&#60;15</div>
+                                <div class="perf_name">мс</div>
+                                <p class="perf_text">Задержка отклика</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="perf_img">
+                        <img src="./img/hexagon.svg" alt="Hexagon">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="reviews">
+            <div class="container">
+                <div class="reviews_wrap">
+                    <div class="reviews_heading">
+                        <div class="c_subheading">Отзывы</div>
+                        <h2 class="reviews_title c_title">Что говорят<br><span class="orange">наши клиенты</span></h2>
+                    </div>
+                    <ul class="reviews_list">
+                        <li class="reviews_item">
+                            <blockquote class="review_quote">"Разница с прошлым ПК - небо и земля. 500 FPS в CS2,
+                                никаких фризов."</blockquote>
+                            <hr class="review_line">
+                            <div class="review_block">
+                                <cite class="review_author">Александр М.</cite>
+                                <div class="review_prof">Киберспортсмен</div>
+                            </div>
+                        </li>
+                        <li class="reviews_item">
+                            <blockquote class="review_quote">"Стримлю в 4K без просадок. Сборка идеальная, поддержка на
+                                высоте."</blockquote>
+                            <hr class="review_line">
+                            <div class="review_block">
+                                <cite class="review_author">Дмитрий К.</cite>
+                                <div class="review_prof">Стример</div>
+                            </div>
+                        </li>
+                        <li class="reviews_item">
+                            <blockquote class="review_quote">"Работаю в Blender - рендер летает. Для игр тоже топ."
+                            </blockquote>
+                            <hr class="review_line">
+                            <div class="review_block">
+                                <cite class="review_author">Игорь В.</cite>
+                                <div class="review_prof">3D художник</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="faq">
+            <div class="container">
+                <div class="faq_wrap">
+                    <div class="faq_heading">
+                        <div class="c_subheading">FAQ</div>
+                        <h2 class="faq_title c_title">Частые<br><span class="orange">вопросы</span></h2>
+                    </div>
+                    <div class="faq_list">
+                        <div class="faq_item">
+                            <div class="faq_btn">
+                                <p class="faq_text">Какая гарантия на компьютеры?</p>
+                                <div class="faq_switch"><i data-lucide="plus"></i></div>
+                            </div>
+                            <p class="faq_answer">Гарантия от 2 до 5 лет в зависимости от конфигурации. На все
+                                комплектующие действует официальная гарантия производителя.</p>
+                        </div>
+                        <div class="faq_item">
+                            <div class="faq_btn">
+                                <p class="faq_text">Можно ли изменить конфигурацию?</p>
+                                <div class="faq_switch"><i data-lucide="plus"></i></div>
+                            </div>
+                            <p class="faq_answer">Все сборки полностью кастомизируются. Вы можете выбрать любые
+                                комплектующие, корпус, систему охлаждения и подсветку.</p>
+                        </div>
+                        <div class="faq_item">
+                            <div class="faq_btn">
+                                <p class="faq_text">Как долго собирается компьютер?</p>
+                                <div class="faq_switch"><i data-lucide="plus"></i></div>
+                            </div>
+                            <p class="faq_answer">Стандартная сборка 3-5 рабочих дней. Премиум сборки с кастомным
+                                охлаждением - до 7 дней. Тщательное тестирование перед отправкой.</p>
+                        </div>
+                        <div class="faq_item">
+                            <div class="faq_btn">
+                                <p class="faq_text">Доставка по России?</p>
+                                <div class="faq_switch"><i data-lucide="plus"></i></div>
+                            </div>
+                            <p class="faq_answer">Москва и МО - курьером (1-2 дня), регионы - транспортной компанией
+                                (3-7 дней). Усиленная упаковка, страховка включена.</p>
+                        </div>
+                        <div class="faq_item">
+                            <div class="faq_btn">
+                                <p class="faq_text">Можно ли купить в рассрочку?</p>
+                                <div class="faq_switch"><i data-lucide="plus"></i></div>
+                            </div>
+                            <p class="faq_answer">Рассрочка на 6, 12 и 24 месяца от партнеров без переплаты. Одобрение
+                                за 5 минут онлайн.</p>
+                        </div>
+                        <div class="faq_item">
+                            <div class="faq_btn">
+                                <p class="faq_text">Помогаете с настройкой?</p>
+                                <div class="faq_switch"><i data-lucide="plus"></i></div>
+                            </div>
+                            <p class="faq_answer">Компьютеры поставляются полностью готовыми с предустановленной
+                                Windows. Бесплатная техподдержка и помощь в настройке удаленно.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="start">
+            <div class="container">
+                <div class="start_wrap">
+                    <div class="start_heading">
+                        <div class="start_subheading c_subheading">Начать</div>
+                        <h2 class="start_title c_title">Собери компьютер<br><span class="orange">мечты</span></h2>
+                    </div>
+                    <p class="start_text">Индивидуальная сборка за 3-5 дней. Гарантия до 5 лет. Доставка по всей России.
+                    </p>
+                    <div class="start_btns">
+                        <button class="start_btn_prime c_button">Начать сборку</button>
+                        <button class="start_btn_sec c_button">Связаться с нами</button>
+                    </div>
+                    <img src="./img/hexagon.svg" alt="" class="start_img start_1">
+                    <img src="./img/hexagon.svg" alt="" class="start_img start_2">
+                </div>
+            </div>
+        </section>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer_wrap">
+                    <div class="footer_main">
+                        <div class="footer_info">
+                            <h2 class="footer_heading">Gaming PC Pro</h2>
+                            <p class="footer_text">Игровые компьютеры премиум-класса с индивидуальной сборкой</p>
+                        </div>
+                        <div class="footer_column">
+                            <h3 class="footer_title">Продукты</h3>
+                            <ul class="footer_list">
+                                <li class="footer_item">Entry</li>
+                                <li class="footer_item">Pro</li>
+                                <li class="footer_item">Ultimate</li>
+                                <li class="footer_item">Кастомная сборка</li>
+                            </ul>
+                        </div>
+                        <div class="footer_column">
+                            <h3 class="footer_title">Поддержка</h3>
+                            <ul class="footer_list">
+                                <li class="footer_item">FAQ</li>
+                                <li class="footer_item">Гарантия</li>
+                                <li class="footer_item">Доставка</li>
+                                <li class="footer_item">Контакты</li>
+                            </ul>
+                        </div>
+                        <div class="footer_column">
+                            <h3 class="footer_title">Контакты</h3>
+                            <ul class="footer_list">
+                                <li class="footer_item">+7 (495) 123-45-67</li>
+                                <li class="footer_item">info@gamingpc.pro</li>
+                                <li class="footer_item">Москва, ул. Примерная, 1</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <hr class="footer_hr">
+                    <div class="footer_about">
+                        <p class="footer_copyright">© 2026 Gaming PC Pro</p>
+                        <div class="footer_media">
+                            <a href="#" class="footer_link">Telegram</a>
+                            <a href="#" class="footer_link">VK</a>
+                            <a href="#" class="footer_link">YouTube</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
     <script src="script.js"></script>
 </body>
+
 </html>
